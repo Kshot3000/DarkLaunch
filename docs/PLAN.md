@@ -6,16 +6,16 @@ Midnight has native tokens but no launchpad. Every project that wants to launch 
 
 ## What already exists
 
-- The DUSK genesis pattern is proven: a one-time capped mint via `mintUnshieldedToken`, allocation sealed at deploy, rewards supply schedule-locked — built for Nocturnals' `dusk-rewards` contract and verified on testnet tooling. DarkLaunch generalizes that pattern from one hardcoded token to any project's launch.
+- The genesis pattern is proven in-house: a one-time capped mint via `mintUnshieldedToken`, allocation sealed at deploy, supply schedule-locked — built and verified on testnet tooling. DarkLaunch generalizes that pattern from one hardcoded token to any project's launch.
 - The surrounding stack is proven in-house: wallet connection through Lace, local proof server, Midnight.js deployment and indexer reads (Android prover work, Tesseract WOTS+ demo on Preview).
 
 ## Phases
 
-1. **Contract generalization** — turn the DUSK genesis pattern into parameterized Compact contracts: supply cap, allocation table, vesting schedule as deploy-time inputs. Local tests: second genesis fails, caps hold, vesting pays only on schedule.
+1. **Contract generalization** — turn the proven genesis pattern into parameterized Compact contracts: supply cap, allocation table, vesting schedule as deploy-time inputs. Local tests: second genesis fails, caps hold, vesting pays only on schedule.
 2. **Distribution modules** — fair launch (equal-claim windows), allocation distribution, and airdrop lists, each as a contract module with its own tests.
 3. **Deploy rehearsal on Preview** — full end-to-end launch of a throwaway token with the shared team test wallet: deploy, genesis, distribution, indexer verification. Runbook written from what actually happened.
 4. **Front end** — launch configuration, participant flow through the user's own wallet, live launch state from the indexer. No keys ever touch the pad.
-5. **First real launch** — DUSK on Midnight, when Midnight mainnet and the pad are both ready. Mainnet deployment is signed by the launching project's own wallet; nothing in DarkLaunch can sign for them.
+5. **First real launch** — a project's token on Midnight mainnet, when the network and the pad are both ready. Mainnet deployment is signed by the launching project's own wallet; nothing in DarkLaunch can sign for them.
 
 ## Honest limits (as of Dec 2026)
 

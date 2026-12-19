@@ -14,10 +14,6 @@ On Midnight, a token doesn't get registered anywhere — it comes into existence
 
 Token types are native to Midnight's ledger: unshielded tokens for public balances and payouts, shielded tokens where privacy is the point. Both are first-class here.
 
-## First launch
-
-DarkLaunch's first real launch is **DUSK**, the currency of [Nocturnal Monsters](https://github.com/Kshot3000/Nocturnals): 12B supply minted once — 2.4B developer allocation, 9.6B for players over 10 years. DUSK launches on Cardano first as a native asset; its Midnight launch happens here, on DarkLaunch, when the pad is proven on testnet.
-
 ## Status
 
 Early build. Everything is developed and proven on Midnight test networks (Preview) first. No mainnet launches, no real funds, until the network and the pad are both ready — and that call belongs to each launching project.

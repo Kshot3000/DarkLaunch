@@ -14,7 +14,7 @@ Midnight has native tokens but no launchpad. Every project that wants to launch 
 1. **Contract generalization** — turn the proven genesis pattern into parameterized Compact contracts: supply cap, allocation table, vesting schedule as deploy-time inputs. Local tests: second genesis fails, caps hold, vesting pays only on schedule.
 2. **Distribution modules** — fair launch (equal-claim windows), allocation distribution, and airdrop lists, each as a contract module with its own tests.
 3. **Deploy rehearsal on Preview** — full end-to-end launch of a throwaway token with the shared team test wallet: deploy, genesis, distribution, indexer verification. Runbook written from what actually happened.
-4. **Front end** — launch configuration, participant flow through the user's own wallet, live launch state from the indexer. No keys ever touch the pad.
+4. **Front end** — launch configuration, participant flow through the user's own wallet, live launch state from the indexer. No keys ever touch the pad. The site must let a user launch a **testnet** token paying the network fees with **their own DUST**: wallet connect on Preview, a DUST preflight that blocks (with faucet/registration guidance) before anything is submitted when DUST is insufficient, wallet-signed deploy + genesis, and indexer verification of the result. Testnet hard-locked — no mainnet path until mainnet is available and Kyle calls it. Spec: `docs/DUST-LAUNCH-FLOW.md`, boarded as issue #6.
 5. **First real launch** — a project's token on Midnight mainnet, when the network and the pad are both ready. Mainnet deployment is signed by the launching project's own wallet; nothing in DarkLaunch can sign for them.
 
 ## Honest limits (as of Dec 2026)

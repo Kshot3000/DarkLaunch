@@ -43,11 +43,11 @@
     <use href="#arc" stroke-width="2"/>
     <use href="#arc" transform="scale(1.067 1.197)" opacity=".58"/>
     <use href="#arc" transform="scale(.96 .91)" opacity=".4"/>
-    <circle cx="198" cy="62" r="29" fill="url(#light)" stroke="none"/>
-    <circle cx="198" cy="62" r="4" fill="white"/>
+
+
   </g>
   <g transform="translate(-125 -134) rotate(-42)">
-    <circle r="117" fill="url(#light)"/>
+    <circle r="88" fill="url(#light)"/>
     <ellipse rx="160" ry="5" fill="url(#light)"/>
     <ellipse rx="4" ry="35" fill="url(#light)"/>
   </g>

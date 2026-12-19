@@ -96,3 +96,54 @@ button {font:inherit;background:none;border:0;padding:10px;cursor:pointer}
   transform-origin:top right;
   transform:rotate(-45deg);
 }
+
+/* Eclipse and horizon */
+.hero {position:relative;isolation:isolate}
+.sky,.orbits {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.art {pointer-events:none}
+.art img {display:block;width:100%;height:auto}
+.motion {
+  position:absolute;bottom:15px;right:0;z-index:1;
+  padding:9px 14px;border:1px solid #395175;border-radius:24px;
+  color:#deebff;background:#061027e8;font-size:.84rem;min-height:44px
+}
+.motion:hover {border-color:var(--blue)}
+em {background:linear-gradient(100deg,#bbdfff,#72acff 78%);background-clip:text;color:transparent}
+.steps li {position:relative;overflow:hidden}
+.steps li:after {
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse at 12% 0%,#398aff33,transparent 70%);opacity:0
+}
+.steps li:hover:after {opacity:1}
+.steps li:hover {border-color:#527bb0}
+#roadmap ol {margin-left:8px;border-left:1px solid #314666;padding-left:32px}
+#roadmap li {position:relative}
+#roadmap li:before {
+  content:"";position:absolute;left:-39px;top:31px;width:11px;height:11px;
+  border-radius:50%;background:#091329;border:1px solid #7999c7
+}
+#roadmap li:first-child:before {
+  top:3px;background:#b7ddff;box-shadow:0 0 0 5px #183561,0 0 22px #5cafff
+}
+#roadmap li:hover:before {border-color:white}
+@media (prefers-reduced-motion:no-preference) {
+  .moving .steps li,.moving .steps li:after,.moving .steps svg,
+  .moving .actions a,.moving .actions span,.moving .repo {
+    transition:transform .32s ease,opacity .32s,border-color .32s,box-shadow .32s
+  }
+  .moving .actions span {display:inline-block}
+  .moving .actions .primary:hover,.moving .repo:hover {box-shadow:0 0 30px #478eff44}
+  .moving .primary:hover span {transform:translateY(3px)}
+  .moving .actions a:last-child:hover span {transform:translateX(4px)}
+  .moving .steps li:hover {transform:translateY(-5px)}
+  .moving .steps li:hover svg {transform:scale(1.1)}
+  .moving .arrive {animation:arrive .55s ease-out both}
+  .moving .steps li:nth-child(2) {animation-delay:.09s}
+  .moving .steps li:nth-child(3) {animation-delay:.18s}
+  @keyframes arrive {from {opacity:.5;translate:0 14px} to {opacity:1;translate:0}}
+}
+@media(max-width:850px) {
+  .motion {bottom:44px}
+  .hero .wrap {padding-bottom:40px}
+}
+@media(forced-colors:active) {em {color:CanvasText}}

@@ -1,5 +1,11 @@
 # DarkLaunch
 
+This project is built on the Midnight Network.
+
+Independent builder — not affiliated with the Midnight Foundation or IOG.
+
+Testnet only.
+
 **A token launchpad for Midnight.**
 
 On Midnight, a token doesn't get registered anywhere — it comes into existence when its contract deploys, and its identity is derived from that contract. Today there is no launchpad that packages that moment up: no standard genesis, no fair distribution, no vesting. DarkLaunch is that pad.
